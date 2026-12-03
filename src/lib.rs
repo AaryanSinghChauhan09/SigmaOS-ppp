@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-ppp: ppp component model.
 //!
 //! Real implementation: ppp_items, events, validation, deterministic storage.
