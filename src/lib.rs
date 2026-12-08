@@ -31,7 +31,10 @@ pub fn links() -> Vec<PppLink> {
                         .ok()
                         .and_then(|s| s.trim().parse::<u32>().ok())
                         .unwrap_or(0);
-                    pids.push((format!("ppp{}", &rest[..rest.len() - 4]), pid));
+                    pids.push((
+                        format!("ppp{}", rest.strip_suffix(".pid").unwrap_or(rest)),
+                        pid,
+                    ));
                 }
             }
         }
@@ -40,10 +43,11 @@ pub fn links() -> Vec<PppLink> {
     if let Ok(rd) = fs::read_dir("/sys/class/net") {
         for e in rd.flatten() {
             let name = e.file_name().to_string_lossy().to_string();
-            if name.starts_with("ppp") && name[3..].chars().all(|c| c.is_ascii_digit()) {
-                if !pids.iter().any(|(i, _)| *i == name) {
-                    pids.push((name, 0));
-                }
+            if name.starts_with("ppp")
+                && name[3..].chars().all(|c| c.is_ascii_digit())
+                && !pids.iter().any(|(i, _)| *i == name)
+            {
+                pids.push((name, 0));
             }
         }
     }
