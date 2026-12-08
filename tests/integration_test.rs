@@ -1,10 +1,6 @@
-// Integration test for SigmaOS-ppp
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
-
-use ppp as _;
+use sigmaos_ppp::*;
 
 #[test]
 fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+    assert!(links().iter().all(|l| l.iface.starts_with("ppp")));
 }
