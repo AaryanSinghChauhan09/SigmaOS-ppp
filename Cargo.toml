@@ -6,5 +6,5 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS ppp component - networking"
 
 [lib]
-name = "ppp"
+name = "sigmaos_ppp"
 path = "src/lib.rs"
