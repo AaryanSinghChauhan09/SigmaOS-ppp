@@ -5,9 +5,16 @@ use std::env;
 use std::ffi::OsString;
 use std::process::ExitCode;
 
+const USAGE: &str = "usage: pppd [options] <peer>     (validated passthrough to pppd)\n       ppp status                  list live ppp interfaces\n       ppp chat SCRIPT [DEVICE]    run chat script\n       ppp which                   backend paths";
+
 fn usage() -> ! {
-    eprintln!("usage: pppd [options] <peer>     (validated passthrough to pppd)\n       ppp status                  list live ppp interfaces\n       ppp chat SCRIPT [DEVICE]    run chat script\n       ppp which                   backend paths");
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -62,7 +69,7 @@ fn main() -> ExitCode {
                 println!("chat: {}", find_chat().unwrap_or_else(|| "MISSING".into()));
                 return ExitCode::SUCCESS;
             }
-            "--help" | "-h" | "help" => usage(),
+            "--help" | "-h" | "help" => help(),
             _ => {
                 // treat as pppd passthrough
                 if let Err(e) = validate_pppd_args(&args) {
