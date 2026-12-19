@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ppp-maintenance
-description: Maintain SigmaOS-ppp (system): PPP
+description: "Maintain SigmaOS-ppp (system): PPP"
 ---
 
 # SigmaOS-ppp Maintenance & Parity Skill
