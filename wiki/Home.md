@@ -4,7 +4,7 @@ PPP
 
 ## Overview
 
-`SigmaOS-ppp` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ppp` — PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
