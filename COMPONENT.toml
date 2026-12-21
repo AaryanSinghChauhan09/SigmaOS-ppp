@@ -7,7 +7,7 @@ description = "PPP link management: pppd passthrough with option validation, cha
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-ppp"]
 depends_on = []
 
 [maturity]
