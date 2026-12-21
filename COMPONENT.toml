@@ -3,7 +3,7 @@ name = "SigmaOS-ppp"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "PPP"
+description = "PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status"
 upstream = []
 
 [contract]
