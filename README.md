@@ -1,6 +1,6 @@
 # SigmaOS-ppp
 
-- **Description:** PPP
+- **Description:** PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~392 non-empty LOC
 - **Tests:** `tests/` present
