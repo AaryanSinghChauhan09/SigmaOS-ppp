@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** PPP
+- **Description:** PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ppp` · Version `0.1.0` · Kind `networking` · Category `Networking`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
