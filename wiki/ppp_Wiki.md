@@ -4,7 +4,7 @@ PPP
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-ppp`
 - **Maturity:** Implemented
 - **Language:** rust
 
