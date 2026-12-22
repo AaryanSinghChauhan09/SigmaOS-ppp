@@ -3,7 +3,7 @@ name = "SigmaOS-ppp"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS ppp component - networking"
+description = "PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status"
 
 [lib]
 name = "sigmaos_ppp"
