@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
